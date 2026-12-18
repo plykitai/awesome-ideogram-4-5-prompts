@@ -1,0 +1,64 @@
+{
+  "schema_version": "plykit-awesome-prompts-v1",
+  "repo_name": "awesome-ideogram-4-5-prompts",
+  "model_slug": "ideogram",
+  "official_model_name": "Ideogram 4.5",
+  "official_maker": "Ideogram",
+  "canonical_url": "https://plykit.ai/ideogram",
+  "modes": [
+    "text-to-image"
+  ],
+  "credit_summary_en": "Flat 90 credits per 1664×2496 PNG portrait cover or poster (1 full run covered by 120 free starter credits, leaving 30 credits).",
+  "prompt_count": 7,
+  "prompts": [
+    {
+      "id": "ideo45-01-mystery-book-cover",
+      "title_en": "ideo45-01-mystery-book-cover",
+      "title_zh": "ideo45-01-mystery-book-cover",
+      "mode": "text-to-image",
+      "file": "prompts/ideo45-01-mystery-book-cover.md"
+    },
+    {
+      "id": "ideo45-02-coffee-festival-poster",
+      "title_en": "ideo45-02-coffee-festival-poster",
+      "title_zh": "ideo45-02-coffee-festival-poster",
+      "mode": "text-to-image",
+      "file": "prompts/ideo45-02-coffee-festival-poster.md"
+    },
+    {
+      "id": "ideo45-03-theater-playbill-2x3",
+      "title_en": "ideo45-03-theater-playbill-2x3",
+      "title_zh": "ideo45-03-theater-playbill-2x3",
+      "mode": "text-to-image",
+      "file": "prompts/ideo45-03-theater-playbill-2x3.md"
+    },
+    {
+      "id": "ideogram-4-5-qs-1",
+      "title_en": "ideogram-4-5-qs-1",
+      "title_zh": "悬疑小说封面排版",
+      "mode": "text-to-image",
+      "file": "prompts/ideogram-4-5-qs-1.md"
+    },
+    {
+      "id": "ideogram-4-5-qs-2",
+      "title_en": "ideogram-4-5-qs-2",
+      "title_zh": "咖啡市集文字海报",
+      "mode": "text-to-image",
+      "file": "prompts/ideogram-4-5-qs-2.md"
+    },
+    {
+      "id": "ideogram-4-5-qs-3",
+      "title_en": "ideogram-4-5-qs-3",
+      "title_zh": "独立戏剧竖版节目单",
+      "mode": "text-to-image",
+      "file": "prompts/ideogram-4-5-qs-3.md"
+    },
+    {
+      "id": "ideogram-4-5-qs-4",
+      "title_en": "ideogram-4-5-qs-4",
+      "title_zh": "植物学食谱封面",
+      "mode": "text-to-image",
+      "file": "prompts/ideogram-4-5-qs-4.md"
+    }
+  ]
+}
